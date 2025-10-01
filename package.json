@@ -1,0 +1,13 @@
+{
+  "name": "telegram-bot-cloudflare",
+  "version": "1.0.0",
+  "description": "ربات تلگرام روی Cloudflare Worker با پشتیبانی عکس و دکمه نهایی",
+  "main": "index.js",
+  "scripts": {
+    "start": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "telegram-bot-ts": "^1.0.0"
+  }
+}
